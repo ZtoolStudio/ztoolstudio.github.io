@@ -32,8 +32,9 @@ nav a:hover { color: var(--cream); }
 .app {
   display: flex; gap: 22px; align-items: center; flex-wrap: wrap;
   background: linear-gradient(135deg, rgba(204, 95, 57, 0.16), rgba(26, 25, 24, 1) 55%);
-  border: 1px solid var(--line); border-radius: 26px; padding: 24px; margin: 28px 0 56px;
+  border: 1px solid var(--line); border-radius: 26px; padding: 24px; margin: 20px 0;
 }
+.app:last-of-type { margin-bottom: 56px; }
 .app img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 40px rgba(204, 95, 57, 0.35); }
 .app .info { flex: 1; min-width: 220px; }
 .app h2 { margin: 0 0 6px; font-size: 24px; }
